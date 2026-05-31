@@ -1,0 +1,15 @@
+# Данные: большие файлы, предоставляются отдельно и в репозиторий не входят
+filtered_data/
+
+# Артефакты обучения CatBoost
+catboost_info/
+
+# Служебные файлы Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Окружение
+.venv/
+venv/
+.env
